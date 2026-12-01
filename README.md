@@ -32,12 +32,13 @@ Proyecto enfocado en la **optimización inteligente de rutas dinámicas de repos
 
 ## 🛠️ Stack Tecnológico
 
-| **Categoría** | **Tecnologías y Herramientas** | 
-| **Ecosistema IA & Protocolos** | **Model Context Protocol (MCP)** (TypeScript), LLM Integration, AI Agents | 
-| **Backend & APIs** | **TypeScript**, **Python**, NestJS, Java (Core/SE), RESTful APIs | 
-| **Data Science & ML** | Python (Pandas, NumPy, Scikit-Learn), Visualización de datos | 
-| **Frontend** | React, Angular, JavaScript (ES6+), HTML5, CSS3 | 
-| **DevOps & Herramientas** | Git, GitHub, Puesta en Producción, Despliegue Continuo | 
+| **Categoría** | **Tecnologías y Herramientas** |
+|---|---|
+| **Ecosistema IA & Protocolos** | **Model Context Protocol (MCP)** (TypeScript), LLM Integration, AI Agents |
+| **Backend & APIs** | **TypeScript**, **Python**, NestJS, Java (Core/SE), RESTful APIs |
+| **Data Science & ML** | Python (Pandas, NumPy, Scikit-Learn), Visualización de datos |
+| **Frontend** | React, Angular, JavaScript (ES6+), HTML5, CSS3 |
+| **DevOps & Herramientas** | Git, GitHub, Puesta en Producción, Despliegue Continuo |
 
 ## 🎓 Formación Académica & Certificaciones
 
